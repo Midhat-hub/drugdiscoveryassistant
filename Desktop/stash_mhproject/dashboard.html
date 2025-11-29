@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Stash — Dashboard & Insights</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-50 text-gray-800 min-h-screen">
+  <!-- Navigation -->
+  <nav class="flex justify-between items-center max-w-7xl mx-auto px-6 py-4 bg-white shadow-sm sticky top-0 z-10">
+    <h1 class="text-2xl font-bold text-blue-600">Stash</h1>
+    <div class="space-x-4">
+      <a href="#" class="text-gray-700 hover:text-blue-600">Dashboard</a>
+      <a href="#" class="text-gray-700 hover:text-blue-600">Insights</a>
+      <a href="#" class="text-gray-700 hover:text-blue-600">Settings</a>
+      <a href="#" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition">Logout</a>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <main class="max-w-7xl mx-auto px-6 py-10">
+    <!-- Overview Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-10">
+      <div class="bg-white p-6 rounded-xl shadow-sm">
+        <h2 class="text-gray-500 text-sm font-medium">Total Spent This Week</h2>
+        <p class="text-3xl font-bold text-blue-600 mt-2">₹4,820</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm">
+        <h2 class="text-gray-500 text-sm font-medium">Total Spent This Month</h2>
+        <p class="text-3xl font-bold text-blue-600 mt-2">₹19,670</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow-sm">
+        <h2 class="text-gray-500 text-sm font-medium">Saved Automatically</h2>
+        <p class="text-3xl font-bold text-green-600 mt-2">₹2,450</p>
+      </div>
+    </div>
+
+    <!-- Charts Section -->
+    <section class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+      <!-- Spend by Category -->
+<div class="bg-white rounded-xl shadow-sm p-6">
+  <h3 class="text-lg font-semibold mb-4 text-gray-800">Spend by Category</h3>
+  <div class="flex justify-center items-center flex-col">
+    <!-- Pie Chart Wrapper -->
+    <div class="relative w-48 h-48 rounded-full bg-[conic-gradient(#3b82f6_0deg_120deg,#60a5fa_120deg_240deg,#93c5fd_240deg_360deg)]">
+      <div class="absolute inset-4 bg-white rounded-full flex items-center justify-center">
+        <span class="text-sm text-gray-600 font-medium text-center px-4">
+          Food • Travel • Subscriptions
+        </span>
+      </div>
+    </div>
+  </div>
+</div>
+
+      <!-- Weekly Overspending Trend -->
+      <div class="bg-white rounded-xl shadow-sm p-6">
+        <h3 class="text-lg font-semibold mb-4 text-gray-800">Weekly Overspending Trend</h3>
+        <!-- Static Bar Chart -->
+        <div class="flex items-end justify-between h-40 gap-2">
+          <div class="w-8 bg-blue-300 h-[50%] rounded"></div>
+          <div class="w-8 bg-blue-400 h-[60%] rounded"></div>
+          <div class="w-8 bg-blue-500 h-[80%] rounded"></div>
+          <div class="w-8 bg-blue-600 h-[90%] rounded"></div>
+          <div class="w-8 bg-blue-400 h-[70%] rounded"></div>
+          <div class="w-8 bg-blue-300 h-[40%] rounded"></div>
+          <div class="w-8 bg-blue-200 h-[35%] rounded"></div>
+        </div>
+        <div class="flex justify-between mt-2 text-xs text-gray-500">
+          <span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span><span>Sun</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Where Your Money Leaked -->
+    <section class="mt-12 bg-white rounded-xl shadow-sm p-6">
+      <h3 class="text-lg font-semibold mb-4 text-gray-800">Where Your Money Leaked 💸</h3>
+      <div class="space-y-3">
+        <div class="flex justify-between items-center border-b pb-2">
+          <p class="text-gray-700">Subscriptions</p>
+          <p class="text-red-500 font-semibold">₹1,299 wasted last month</p>
+        </div>
+        <div class="flex justify-between items-center border-b pb-2">
+          <p class="text-gray-700">Food Deliveries</p>
+          <p class="text-red-500 font-semibold">₹850 overspent</p>
+        </div>
+        <div class="flex justify-between items-center">
+          <p class="text-gray-700">Impulse Shopping</p>
+          <p class="text-red-500 font-semibold">₹2,100 leaked</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="mt-16 py-6 border-t text-center text-gray-500 text-sm">
+    © 2025 Stash • All rights reserved.
+  </footer>
+</body>
+</html>
